@@ -1,0 +1,12 @@
+[
+  {"rank": 1, "name": "John Pennekamp Coral Reef State Park", "park_id": 31},
+  {"rank": 2, "name": "Long Key State Park", "park_id": 43},
+  {"rank": 3, "name": "Jonathan Dickinson State Park", "park_id": 32},
+  {"rank": 4, "name": "Collier-Seminole State Park", "park_id": 13},
+  {"rank": 5, "name": "Curry Hammock State Park", "park_id": 15},
+  {"rank": 6, "name": "Bahia Honda State Park", "park_id": 4},
+  {"rank": 7, "name": "Koreshan State Park", "park_id": 35},
+  {"rank": 8, "name": "Kissimmee Prairie Preserve State Park", "park_id": 34},
+  {"rank": 9, "name": "Cayo Costa State Park", "park_id": 12},
+  {"rank": 10, "name": "Highlands Hammock State Park", "park_id": 27}
+]
